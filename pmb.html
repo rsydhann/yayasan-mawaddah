@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penerimaan Murid Baru (PMB) - Yayasan Mawaddah Indonesia</title>
+  <link rel="icon" type="image/png" href="assets/Image/logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="pmb-body">
+
+  <!-- Minimalist Header Khusus PMB -->
+  <header class="pmb-brand-header">
+    <div class="pmb-header-container">
+      <div class="logo-container">
+        <a href="index.html" class="logo-link">
+          <img src="assets/Image/logo-text.png" alt="Logo Mawaddah" class="logo">
+          <span class="brand-title">Yayasan Mawaddah Indonesia</span>
+        </a>
+      </div>
+      <a href="index.html" class="back-to-main">&larr; Beranda Utama</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pmb-hero">
+    <div class="pmb-container">
+      <span class="badge-hero">Pendaftaran Online</span>
+      <h1>Penerimaan Murid Baru (PMB)</h1>
+      <p>Taisiru Ar-Rahman Boarding School (TABS) — Tahun Ajaran 2026/2027</p>
+    </div>
+  </section>
+
+  <!-- Alur Pendaftaran -->
+  <section class="pmb-info">
+    <div class="pmb-container">
+      <h2 class="section-title-center">Alur Pendaftaran</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-number">1</span>
+          <h3>Mengisi Formulir</h3>
+          <p>Lengkapi data calon santri dan orang tua secara online melalui form di bawah ini.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">2</span>
+          <h3>Konfirmasi & Berkas</h3>
+          <p>Upload/Kirim berkas persyaratan administrasi dan bukti pembayaran pendaftaran.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">3</span>
+          <h3>Tes Seleksi</h3>
+          <p>Mengikuti tes membaca Al-Qur'an, wawancara, dan tes potensi akademik.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">4</span>
+          <h3>Pengumuman</h3>
+          <p>Hasil seleksi akan diumumkan melalui panitia PMB dan kontak terdaftar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Pendaftaran -->
+  <section class="pmb-form-section">
+    <div class="pmb-container">
+      <div class="form-header-text">
+        <h2>Formulir Pendaftaran Calon Santri Baru</h2>
+        <p>Silakan isi formulir dengan data yang valid dan lengkap.</p>
+      </div>
+
+      <!-- FORM INTEGRASI FORMSUBMIT -->
+      <!-- Ganti 'emailanda@domain.com' dengan alamat email penerima data pendaftaran -->
+      <form action="https://formsubmit.co/muhammadrsy028@gmail.com" method="POST" class="pmb-form">
+        
+        <!-- Fitur Tambahan FormSubmit (Hidden Input) -->
+        <input type="hidden" name="_subject" value="Pendaftaran Santri Baru - PMB Online">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+
+        <!-- Pilihan Unit/Kampus Tujuan -->
+        <fieldset>
+          <legend>Pilihan Unit Pesantren (TABS)</legend>
+          <div class="form-group">
+            <label for="lokasi_tabs">Pilih Cabang TABS Tujuan *</label>
+            <select id="lokasi_tabs" name="Cabang TABS Tujuan" required>
+              <option value="">-- Pilih Cabang --</option>
+              <option value="TABS Banjarnegara - SMP/SMA Putra">TABS Banjarnegara (Jateng) - SMP/SMA Putra</option>
+              <option value="TABS Purbalingga - SMP/SMA Putra">TABS Purbalingga (Jateng) - SMP/SMA Putra</option>
+              <option value="TABS Purbalingga - SMP/SMA Putri">TABS Purbalingga (Jateng) - SMP/SMA Putri</option>
+              <option value="TABS Cianjur - SMP">TABS Cianjur (Jabar) - SMP</option>
+              <option value="TABS Cilacap - SMP">TABS Cilacap (Jateng) - SMP</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="jenjang">Jenjang Pendidikan *</label>
+            <select id="jenjang" name="Jenjang Pendidikan" required>
+              <option value="">-- Pilih Jenjang --</option>
+              <option value="SMP">SMP (Sekolah Menengah Pertama)</option>
+              <option value="SMA">SMA (Sekolah Menengah Atas)</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <!-- Data Calon Santri -->
+        <fieldset>
+          <legend>Data Calon Santri</legend>
+          <div class="form-group">
+            <label for="nama_lengkap">Nama Lengkap Santri *</label>
+            <input type="text" id="nama_lengkap" name="Nama Santri" placeholder="Sesuai Akta Kelahiran" required>
+          </div>
+
+          <div class="form-group">
+            <label for="nisn">NISN *</label>
+            <input type="text" id="nisn" name="NISN" placeholder="Nomor Induk Siswa Nasional" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="tempat_lahir">Tempat Lahir *</label>
+              <input type="text" id="tempat_lahir" name="Tempat Lahir" required>
+            </div>
+            <div class="form-group">
+              <label for="tanggal_lahir">Tanggal Lahir *</label>
+              <input type="date" id="tanggal_lahir" name="Tanggal Lahir" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="jenis_kelamin">Jenis Kelamin *</label>
+            <select id="jenis_kelamin" name="Jenis Kelamin" required>
+              <option value="">-- Pilih Jenis Kelamin --</option>
+              <option value="Laki-laki">Laki-laki</option>
+              <option value="Perempuan">Perempuan</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="sekolah_asal">Sekolah Asal *</label>
+            <input type="text" id="sekolah_asal" name="Sekolah Asal" placeholder="Contoh: SD Negeri 1 / MI Mawaddah" required>
+          </div>
+        </fieldset>
+
+        <!-- Data Orang Tua / Wali -->
+        <fieldset>
+          <legend>Data Orang Tua / Wali</legend>
+          <div class="form-group">
+            <label for="nama_ayah">Nama Ayah / Wali *</label>
+            <input type="text" id="nama_ayah" name="Nama Ayah/Wali" required>
+          </div>
+
+          <div class="form-group">
+            <label for="nama_ibu">Nama Ibu *</label>
+            <input type="text" id="nama_ibu" name="Nama Ibu" required>
+          </div>
+
+          <div class="form-group">
+            <label for="whatsapp">No. WhatsApp / Telepon Aktif *</label>
+            <input type="tel" id="whatsapp" name="No WhatsApp" placeholder="Contoh: 081234567890" required>
+          </div>
+
+          <div class="form-group">
+            <label for="alamat">Alamat Lengkap Domisili *</label>
+            <textarea id="alamat" name="Alamat Domisili" rows="3" placeholder="Jl. Nama Jalan, RT/RW, Desa/Kelurahan, Kecamatan, Kabupaten/Kota" required></textarea>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">Kirim Pendaftaran Santri Baru</button>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Info Box -->
+  <section class="pmb-contact">
+    <div class="pmb-container">
+      <h3>Butuh Bantuan Pendaftaran?</h3>
+      <p>Hubungi Panitia PMB Yayasan Mawaddah Indonesia:</p>
+      <p class="contact-details">
+        <strong>WhatsApp Hot-line:</strong> <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a> &nbsp;|&nbsp; 
+        <strong>Email:</strong> <a href="mailto:pmb@mawaddah.or.id">pmb@mawaddah.or.id</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer class="pmb-footer">
+    <p>&copy; 2026 Yayasan Mawaddah Indonesia. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
